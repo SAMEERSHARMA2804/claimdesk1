@@ -187,9 +187,7 @@ Target: 7/7 practice claims. Actual score: not verified.
 
 As recorded in the product note, total-loss candidates use the normal estimate pending senior review (an assumption requiring PO confirmation); flags are computed even on rejected claims; SLA clocks use reported_at for initial status time. The planned scope excludes cloud storage, real message delivery, payment rails and multi-user authentication.
 
-## Level 3 option
 
-Not confirmed. Level 3 requires PO approval after Levels 1 and 2 work. Any agent must use exposed tools, log tool calls and leave financial approvals and rejections under human control.
 
 ## Completion status
 
